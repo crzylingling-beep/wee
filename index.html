@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&Blue’s Café — Bakery Café</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="brand">
+            <h1>A&Blue’s Café</h1>
+            <p>Bakery Café</p>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav>
+            <ul>
+                <li><a href="#hero">Brand Tagline</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu & Pricing</a></li>
+                <li><a href="#space-events">Space & Events</a></li>
+                <li><a href="#transport-hours">Transport & Hours</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section 1: Brand Tagline -->
+        <section id="hero">
+            <h2>Brand Tagline</h2>
+            <p class="tagline">Every Sip, Every Bite, Pure Delight.</p>
+            <figure class="photo-card">
+                <img src="images/hero.jpg" alt="Cozy interior of A&Blue’s Café with warm sunlight, freshly baked croissants on display, and a fresh latte on a wooden table." width="1200" height="675">
+                <figcaption>AI-generated illustration</figcaption>
+            </figure>
+        </section>
+
+        <!-- Section 2: About Us -->
+        <section id="about">
+            <h2>About Us</h2>
+            
+            <article class="brand-story">
+                <h3>Brand story</h3>
+                <p>At A&Blue’s Café, we believe happiness is found in life’s simplest pleasures — freshly baked bread, delicious treats, and a comforting cup of coffee.</p>
+                <p>Made with love and served with care, every creation brings people together and turns everyday moments into something special.</p>
+                <p>A&Blue’s Café — Every Sip, Every Bite, Pure Delight.</p>
+            </article>
+
+            <article class="features-commitments">
+                <h3>Features & commitments</h3>
+                
+                <h4>Our Features</h4>
+                <ul>
+                    <li><strong>Freshly Baked Goodness</strong> — Delicious breads and pastries made with care.</li>
+                    <li><strong>Quality Coffee & Drinks</strong> — Every cup prepared to bring comfort and delight.</li>
+                    <li><strong>Cozy & Welcoming Space</strong> — A relaxing place to enjoy life’s simple pleasures.</li>
+                </ul>
+
+                <h4>Our Commitments</h4>
+                <ul>
+                    <li><strong>Quality First</strong> — We value quality ingredients and great taste.</li>
+                    <li><strong>Made with Care</strong> — Every product is prepared with passion and attention to detail.</li>
+                    <li><strong>Customer Happiness</strong> — We strive to make every visit warm, memorable, and satisfying.</li>
+                </ul>
+            </article>
+
+            <div class="photo-gallery">
+                <img src="images/about-bakers.jpg" alt="Bakers working on fresh bread" width="1200" height="675">
+                <figure class="photo-card">
+                    <img src="images/about-coffee.jpg" alt="Close-up of an artisan barista hand-pouring drip coffee into a ceramic mug on a warm beige counter." width="1200" height="675">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+                <img src="images/about-space.jpg" alt="Cozy and welcoming space" width="1200" height="675">
+            </div>
+        </section>
+
+        <!-- Section 3: Menu & Pricing -->
+        <section id="menu">
+            <h2>Menu & Pricing</h2>
+            <p class="menu-intro">Here is the complete menu for A&Blue’s Café, including all the drinks, breads, pastries, and special offers with prices in New Taiwan dollars (NT$).</p>
+            <p class="slogan">A&Blue’s Café — MENU & PRICING — Every Sip, Every Bite, Pure Delight.</p>
+
+            <!-- Category Filter Buttons -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="non-coffee">Non-Coffee</button>
+                <button class="filter-btn" data-filter="bread">Freshly Baked Bread</button>
+                <button class="filter-btn" data-filter="pastries">Pastries & Treats</button>
+                <button class="filter-btn" data-filter="offers">Special Offers</button>
+            </div>
+
+            <article class="menu-category" data-category="coffee">
+                <h3>☕ Coffee</h3>
+                <p>Freshly brewed to brighten your day.</p>
+                <ul>
+                    <li><span>Americano</span> <span>NT$90</span></li>
+                    <li><span>Café Latte</span> <span>NT$120</span></li>
+                    <li><span>Cappuccino</span> <span>NT$120</span></li>
+                    <li><span>Mocha</span> <span>NT$140</span></li>
+                </ul>
+                <img src="images/menu-coffee.jpg" alt="Freshly brewed coffee" width="1200" height="675">
+            </article>
+
+            <article class="menu-category" data-category="non-coffee">
+                <h3>🧋 Non-Coffee Drinks</h3>
+                <p>Refreshing drinks for every mood.</p>
+                <ul>
+                    <li><span>Matcha Latte</span> <span>NT$130</span></li>
+                    <li><span>Chocolate</span> <span>NT$120</span></li>
+                    <li><span>Milk Tea</span> <span>NT$100</span></li>
+                    <li><span>lemon Tea</span> <span>NT$90</span></li>
+                </ul>
+            </article>
+
+            <article class="menu-category" data-category="bread">
+                <h3>🥖 Freshly Baked Bread</h3>
+                <p>Baked with care and served fresh.</p>
+                <ul>
+                    <li><span>Butter Bread</span> <span>NT$45</span></li>
+                    <li><span>Garlic Bread</span> <span>NT$55</span></li>
+                    <li><span>Chocolate Bread</span> <span>NT$55</span></li>
+                    <li><span>Sourdough Loaf</span> <span>NT$150</span></li>
+                </ul>
+                <figure class="photo-card">
+                    <img src="images/menu-bread.jpg" alt="Assortment of freshly baked sourdough loaves, garlic bread, and golden pastries arranged on a wooden board." width="1200" height="675">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+            </article>
+
+            <article class="menu-category" data-category="pastries">
+                <h3>🥐 Pastries & Treats</h3>
+                <p>Little indulgences made to delight.</p>
+                <ul>
+                    <li><span>Butter Croissant</span> <span>NT$75</span></li>
+                    <li><span>Chocolate Muffin</span> <span>NT$70</span></li>
+                    <li><span>Cinnamon Roll</span> <span>NT$85</span></li>
+                    <li><span>Cheesecake Slice</span> <span>NT$130</span></li>
+                </ul>
+                <img src="images/menu-pastry.jpg" alt="Pastries and treats" width="1200" height="675">
+            </article>
+
+            <article class="special-offers" data-category="offers">
+                <h3>✨ Special Offers</h3>
+                <dl>
+                    <dt>Coffee & Bread Combo</dt>
+                    <dd>One regular coffee + selected bread (Save $20 / NT$20 off)</dd>
+                    
+                    <dt>Morning Treat</dt>
+                    <dd>Americano + Butter Croissant — NT$145</dd>
+                    
+                    <dt>Loyalty Rewards</dt>
+                    <dd>Collect 9 stamps and get your 10th regular drink free.</dd>
+                </dl>
+            </article>
+
+            <p class="menu-closing">Thank you for making A&Blue’s Café part of your day. Every Sip, Every Bite, Pure Delight.</p>
+        </section>
+
+        <!-- Section 4: Space & Events -->
+        <section id="space-events">
+            <h2>Space & Events</h2>
+
+            <article class="space-features-rules">
+                <h3>Space Features & Rules</h3>
+                
+                <h4>Space Areas</h4>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Area</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dining Area</td>
+                            <td>Cozy seating for customers to enjoy coffee, bread, and pastries.</td>
+                        </tr>
+                        <tr>
+                            <td>Counter & Ordering Area</td>
+                            <td>A welcoming counter for ordering drinks and bakery products.</td>
+                        </tr>
+                        <tr>
+                            <td>Bakery Display</td>
+                            <td>An attractive display showcasing freshly baked bread, cakes, and pastries.</td>
+                        </tr>
+                        <tr>
+                            <td>Coffee Preparation Area</td>
+                            <td>A dedicated space for preparing coffee, tea, and other beverages.</td>
+                        </tr>
+                        <tr>
+                            <td>Baking & Kitchen Area</td>
+                            <td>A clean, organized area for baking bread and preparing food.</td>
+                        </tr>
+                        <tr>
+                            <td>Outdoor Seating</td>
+                            <td>Optional outdoor tables for customers who enjoy fresh air.</td>
+                        </tr>
+                        <tr>
+                            <td>Storage Area</td>
+                            <td>Organized storage for ingredients, packaging, and café supplies.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4>Features</h4>
+                <ul>
+                    <li><strong>Cozy and Relaxing Atmosphere</strong> — A comfortable space for relaxing, studying, or meeting friends.</li>
+                    <li><strong>Freshly Baked Products</strong> — A selection of breads, pastries, and sweet treats.</li>
+                    <li><strong>Quality Coffee and Drinks</strong> — Coffee and refreshing beverages prepared with care.</li>
+                    <li><strong>Modern Interior Design</strong> — A clean, inviting design featuring blue, cream, and warm beige tones.</li>
+                    <li><strong>Free Wi-Fi</strong> — Convenient internet access for customers.</li>
+                    <li><strong>Comfortable Seating</strong> — Tables suitable for individuals, couples, and small groups.</li>
+                    <li><strong>Takeaway Service</strong> — Convenient packaging for customers on the go.</li>
+                    <li><strong>Friendly Customer Service</strong> — Warm and attentive service to make every visit enjoyable.</li>
+                </ul>
+            </article>
+
+            <article class="regular-events">
+                <h3>Regular events</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Event Name</th>
+                            <th>Frequency</th>
+                            <th>Time</th>
+                            <th>Fee</th>
+                            <th>Size</th>
+                            <th>Registration</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Coffee & Chill</td>
+                            <td>Every Monday</td>
+                            <td>2:00–4:00 PM</td>
+                            <td>Free; purchase required</td>
+                            <td>10–15 people</td>
+                            <td>Walk-in or online</td>
+                        </tr>
+                        <tr>
+                            <td>Bread Baking Workshop</td>
+                            <td>Every Saturday</td>
+                            <td>10:00 AM–12:00 PM</td>
+                            <td>NT$500/person</td>
+                            <td>8–10 people</td>
+                            <td>Advance booking</td>
+                        </tr>
+                        <tr>
+                            <td>Coffee Tasting Session</td>
+                            <td>Every 2nd Wednesday</td>
+                            <td>3:00–4:30 PM</td>
+                            <td>NT$250/person</td>
+                            <td>8–12 people</td>
+                            <td>Online registration</td>
+                        </tr>
+                        <tr>
+                            <td>Paint & Sip</td>
+                            <td>Every 3rd Friday</td>
+                            <td>6:00–8:00 PM</td>
+                            <td>NT$450/person</td>
+                            <td>10–15 people</td>
+                            <td>Advance booking</td>
+                        </tr>
+                        <tr>
+                            <td>Sweet Treats Day</td>
+                            <td>Every last Sunday</td>
+                            <td>1:00–5:00 PM</td>
+                            <td>Free entry; products sold separately</td>
+                            <td>15–25 people</td>
+                            <td>Walk-in</td>
+                        </tr>
+                        <tr>
+                            <td>Book & Brew Club</td>
+                            <td>Every 4th Thursday</td>
+                            <td>6:00–7:30 PM</td>
+                            <td>NT$150/person, including one drink</td>
+                            <td>8–12 people</td>
+                            <td>Online or in-store</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <div class="space-gallery">
+                <figure class="photo-card">
+                    <img src="images/space-interior.jpg" alt="Bright and welcoming dining area at A&Blue’s Café with comfortable seating, slate blue accents, and large windows." width="1200" height="675">
+                    <figcaption>AI-generated illustration</figcaption>
+                </figure>
+                <img src="images/space-events.jpg" alt="Workshop event in progress" width="1200" height="675">
+            </div>
+        </section>
+
+        <!-- Section 5: Transport & Hours -->
+        <section id="transport-hours">
+            <h2>Transport & Hours</h2>
+
+            <article class="transportation">
+                <h3>Transportation</h3>
+                <dl>
+                    <dt>🚗 Private Car</dt>
+                    <dd>Customers can travel by car; nearby parking is recommended.</dd>
+
+                    <dt>🛵 Scooter / Motorcycle</dt>
+                    <dd>Scooter parking may be available near the café.</dd>
+
+                    <dt>🚌 Public Bus</dt>
+                    <dd>Accessible by local bus routes, depending on the café’s location.</dd>
+
+                    <dt>🚶 Walking</dt>
+                    <dd>Convenient for nearby residents, students, and office workers.</dd>
+
+                    <dt>🛵 Delivery Service</dt>
+                    <dd>Takeaway and delivery options may be offered for customer convenience.</dd>
+                </dl>
+            </article>
+
+            <!-- Map Placeholder Box -->
+            <div class="map-placeholder" aria-label="Location map placeholder">
+                <span class="map-icon" aria-hidden="true">📍</span>
+                <p><strong>Location Map Placeholder</strong></p>
+                <p>Street address to be confirmed upon final setup.</p>
+            </div>
+
+            <article class="operating-hours">
+                <h3>Operating Hours</h3>
+                <div class="status-container">
+                    <strong>Current Status:</strong> <span id="open-status" class="status-badge">Checking...</span>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Opening Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>8:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Tuesday</td><td>8:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Wednesday</td><td>8:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Thursday</td><td>8:00 AM – 8:00 PM</td></tr>
+                        <tr><td>Friday</td><td>8:00 AM – 9:00 PM</td></tr>
+                        <tr><td>Saturday</td><td>9:00 AM – 9:00 PM</td></tr>
+                        <tr><td>Sunday</td><td>9:00 AM – 7:00 PM</td></tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <img src="images/transport-storefront.jpg" alt="A&Blue’s Café Storefront" width="1200" height="675">
+        </section>
+
+        <!-- Section 6: FAQ -->
+        <section id="faq">
+            <h2>FAQ</h2>
+            <h3>Frequently Asked Questions (FAQ)</h3>
+
+            <dl class="faq-list">
+                <dt>What products does A&Blue’s Café offer?</dt>
+                <dd>We offer freshly baked bread, pastries, cakes, coffee, tea, and other refreshing beverages.</dd>
+
+                <dt>What are your opening hours?</dt>
+                <dd></dd>
+
+                <dt>Do you offer takeaway or delivery?</dt>
+                <dd></dd>
+
+                <dt>Do I need to reserve a table?</dt>
+                <dd></dd>
+
+                <dt>Do you offer workshops or special events?</dt>
+                <dd></dd>
+
+                <dt>Do you have vegetarian options?</dt>
+                <dd></dd>
+
+                <dt>What payment methods do you accept?</dt>
+                <dd></dd>
+
+                <dt>What makes A&Blue’s Café special?</dt>
+                <dd>We combine freshly baked goodness, carefully prepared drinks, and a cozy atmosphere to make every visit enjoyable.</dd>
+            </dl>
+
+            <img src="images/faq-decor.jpg" alt="Decorative café interior detail" width="1200" height="675">
+        </section>
+
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>A&Blue’s Café</strong> — Bakery Café</p>
+        <p>Every Sip, Every Bite, Pure Delight.</p>
+    </footer>
+
+</body>
+</html>
